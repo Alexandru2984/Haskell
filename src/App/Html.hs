@@ -35,9 +35,9 @@ layout active title content = do
         body_ $ do
             a_ [class_ "skip-link", href_ "#main"] "Skip to content"
             aside_ [class_ "sidebar"] $ do
-                a_ [href_ "/", class_ "brand", attr "aria-label" "Haskell Pulse home"] $ do
+                a_ [href_ "/", class_ "brand"] $ do
                     span_ [class_ "brand-mark", attr "aria-hidden" "true"] "λ"
-                    span_ $ do "pulse"; small_ "HASKELL OBSERVATORY"
+                    span_ $ do "pulse "; small_ "HASKELL OBSERVATORY"
                 div_ [class_ "nav-label"] "WORKSPACE"
                 nav_ [attr "aria-label" "Main navigation"] $ do
                     navItem "overview" "/" "◫" "Overview"
